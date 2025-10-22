@@ -1,0 +1,1 @@
+A simple page designed by tailwind
